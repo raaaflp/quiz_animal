@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz dos Animais</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6dd5ed, #2193b0);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.tela {
+  display: none; /* Todas as telas começam escondidas */
+  padding: 50px;
+}
+
+button {
+  margin: 10px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #f1c40f;
+}
+</style>
+</head>
+<body>
+
+  <!-- Tela inicial -->
+  <div id="inicio" class="tela">
+    <h1>Bem-vindo ao Quiz: Qual animal você é?</h1>
+    <button onclick="iniciarQuiz()">Começar</button>
+  </div>
+
+  <!-- Pergunta 1 -->
+  <div id="pergunta1" class="tela">
+    <h2>Pergunta 1: Qual ambiente você prefere?</h2>
+    <button onclick="responder(1, 'gato')">Um lugar tranquilo e aconchegante</button>
+    <button onclick="responder(1, 'cachorro')">Em qualquer lugar, desde que tenha amigos</button>
+    <button onclick="responder(1, 'aguia')">Lugares altos e com boa vista</button>
+    <button onclick="responder(1, 'golfinho')">Perto da água, de preferência no mar</button>
+  </div>
+
+  <!-- Pergunta 2 -->
+  <div id="pergunta2" class="tela">
+    <h2>Pergunta 2: Como você lida com problemas?</h2>
+    <button onclick="responder(2, 'gato')">Penso sozinho e encontro uma solução criativa</button>
+    <button onclick="responder(2, 'cachorro')">Peço ajuda ou apoio aos amigos</button>
+    <button onclick="responder(2, 'aguia')">Analiso de cima e traço uma estratégia</button>
+    <button onclick="responder(2, 'golfinho')">Transformo a situação em algo leve e tento rir dela</button>
+  </div>
+
+  <!-- Pergunta 3 -->
+  <div id="pergunta3" class="tela">
+    <h2>Pergunta 3: O que você mais valoriza?</h2>
+    <button onclick="responder(3, 'gato')">Independência</button>
+    <button onclick="responder(3, 'cachorro')">Amizade</button>
+    <button onclick="responder(3, 'aguia')">Liberdade</button>
+    <button onclick="responder(3, 'golfinho')">Diversão</button>
+  </div>
+
+  <!-- Pergunta 4 -->
+  <div id="pergunta4" class="tela">
+    <h2>Pergunta 4: Qual dessas qualidades combina mais com você?</h2>
+    <button onclick="responder(4, 'gato')">Criatividade</button>
+    <button onclick="responder(4, 'cachorro')">Lealdade</button>
+    <button onclick="responder(4, 'aguia')">Coragem</button>
+    <button onclick="responder(4, 'golfinho')">Alegria</button>
+  </div>
+
+  <!-- Resultado -->
+  <div id="resultado" class="tela">
+    <h2>Resultado:</h2>
+    <p id="textoResultado"></p>
+    <button onclick="reiniciar()">Recomeçar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
